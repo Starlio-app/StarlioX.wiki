@@ -1,1 +1,2 @@
+- **[FAQ](https://github.com/Redume/EveryNasa/wiki/FAQ)**
 - **[How to build project](https://github.com/Redume/EveryNasa/wiki/How-to-build)**
