@@ -11,5 +11,5 @@ go build -ldflags "-s -H windowsgui"
 ```
 5. Finally, you can create an .msi file
 ```bash
-go-msi make -msi EveryNASA.msi --version 2.3.2 -s wix -l NOTICE
+go-msi make -msi EveryNASA.msi --version <version> -s wix -l NOTICE
 ```
